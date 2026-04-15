@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [40.5, 38.5]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Northern Kurdish / Kurmanji (centroid)",
+        "note": "Approximate centroid weighted towards southeastern Turkey, where the majority of speakers reside",
+        "certainty": "approximate",
+        "source": "eth23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [[
+            [38.5, 37.0], [44.5, 37.0], [44.5, 40.5],
+            [40.0, 40.5], [38.0, 39.0], [38.5, 37.0]
+          ]],
+          [[
+            [36.0, 36.4], [42.5, 36.4], [42.5, 37.2], [36.0, 37.2], [36.0, 36.4]
+          ]],
+          [[
+            [42.0, 36.5], [44.5, 36.5], [44.5, 37.5], [42.0, 37.5], [42.0, 36.5]
+          ]]
+        ]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Kurmanji speaker areas (3 main regions)",
+        "note": "Southeastern Turkey (largest, ~13M speakers), northeastern Syria / Rojava (~1.8M), and Duhok Governorate in Iraqi Kurdistan (~800K). Boundaries are highly approximate; Kurmanji speakers are interspersed with Turkish, Arabic, and other Kurdish communities throughout.",
+        "certainty": "approximate",
+        "source": "eth23"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "",
+  "name": "",
+  "nativeName": null,
+  "type": "",
+  "iso": null,
+  "glottocode": null,
+  "status": null,
+  "family": [],
+  "macroLanguage": null,
+  "dialects": [],
+  "siblings": [],
+  "relatedProjects": [],
+  "geo": {
+    "centroid": null,
+    "file": null
+  },
+  "altNames": [
+    {
+      "name": "",
+      "type": "",
+      "langs": [],
+      "refs": []
+    }
+  ],
+  "speakers": [
+    {
+      "region": "",
+      "count": 0
+    }
+  ],
+  "scripts": [
+    {
+      "name": "",
+      "dir": "",
+      "note": null,
+      "refs": [],
+      "chars": [
+        {
+          "char": "",
+          "refs": [],
+          "note": null
+        }
+      ]
+    }
+  ],
+  "features": {},
+  "vocab": [
+    {
+      "gloss": "",
+      "form": "",
+      "ipa": ""
+    }
+  ],
+  "factoids": [
+    {
+      "text": "",
+      "src": null
+    }
+  ]
+}

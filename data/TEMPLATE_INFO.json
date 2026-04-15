@@ -1,0 +1,121 @@
+{
+  "_note_file": "TEMPLATE_INFO.json — annotated template for language info files. Copy TEMPLATE.json (not this file) when starting a new entry. This file exists purely for reference. The _note_* keys are ignored by the data loader and may be freely deleted from working files.",
+
+  "id": "",
+  "_note_id": "Must match the filename stem exactly (e.g. 'kurmanji' for data/info/kurmanji.json). Used as the key in the langs object and in all cross-references (macroLanguage, dialects, siblings). Lowercase, no spaces — use hyphens if needed (e.g. 'northern-zazaki'). Run generate_index.py after creating or renaming a file.",
+
+  "name": "",
+  "_note_name": "The single canonical English display name shown in the sidebar and as the page heading. Must match the 'name' field of the entry in altNames that has type 'primary'. Choose the most widely accepted scholarly or ISO/Glottolog label in English.",
+
+  "nativeName": null,
+  "_note_nativeName": "A brief native-script display string shown in the page subtitle, purely decorative. Use null if none is established. For multiple scripts, separate with ' / ' (e.g. 'کوردی / Kurdî'). Full native-name documentation belongs in altNames with type 'native'.",
+
+  "type": "",
+  "_note_type": "Exactly one of: 'macro' (a cover term for a dialect continuum, e.g. Kurdish), 'language' (a distinct variety with its own ISO code or scholarly consensus), 'dialect' (a sub-variety of a language). Determines the dot colour in the sidebar and the badge on the info page.",
+
+  "iso": null,
+  "_note_iso": "ISO 639-3 three-letter code, or null if none is assigned. Check https://iso639-3.sil.org. Macro-languages typically have a family-level code (e.g. 'kur') which differs from the codes of their member varieties.",
+
+  "glottocode": null,
+  "_note_glottocode": "Glottolog 4-letter+4-digit code (e.g. 'nort2641'), or null if not listed. Look up at https://glottolog.org. Low-resource and undocumented varieties are often absent from Glottolog — that is fine, leave null and add a factoid noting the gap if relevant.",
+
+  "status": null,
+  "_note_status": "UNESCO endangerment level. Use exactly one of: 'safe', 'vulnerable', 'definitely endangered', 'severely endangered', 'critically endangered', 'dormant', 'extinct'. Use null if status is genuinely unknown or contested. Avoid guessing — cite the source in a factoid if it differs from UNESCO's assessment.",
+
+  "family": [],
+  "_note_family": "Ordered array from broadest grouping to most immediate parent, NOT including the language itself. Used to build the breadcrumb. Example for Kurmanji: ['Indo-European', 'Iranian', 'Northwestern Iranian', 'Kurdish']. The language's own name is appended automatically by the renderer.",
+
+  "macroLanguage": null,
+  "_note_macroLanguage": "The id of the direct parent variety in our dataset, or null for top-level entries. Must exactly match the id of an existing file in data/info/. This controls the sidebar tree: the parent's 'dialects' array should list this entry's id as a child. Keep both sides in sync.",
+
+  "dialects": [],
+  "_note_dialects": "Array of ids of child varieties (dialects or sub-varieties) of this entry. Each id must match an existing data/info/<id>.json file. This array defines the sidebar nesting order — children appear indented under this entry in the order listed here.",
+
+  "siblings": [],
+  "_note_siblings": "Array of ids of varieties at the same level that are closely related but not parent/child. Used to render 'Sibling variety' relation cards on the info page. Sibling relationships are symmetric — if A lists B as a sibling, B should also list A. The renderer does not enforce this automatically.",
+
+  "relatedProjects": [],
+  "_note_relatedProjects": "Array of project ids from data/projects.json. Controls which research project cards appear at the bottom of the info page. Add new projects to projects.json first, then reference them here.",
+
+  "geo": {
+    "centroid": null,
+    "_note_centroid": "A [longitude, latitude] coordinate pair in GeoJSON order (longitude FIRST). This is the opposite of Google Maps order. Example for Kobani: [38.356, 36.893]. Used as a fallback view centre if the GeoJSON file cannot be loaded, and for the centroid-only marker if no polygon data exists yet. Set to null if no coordinate is known.",
+
+    "file": null,
+    "_note_file": "Path to the GeoJSON file relative to the project root, e.g. 'data/geo/kurmanji.geojson'. The file must be a valid GeoJSON FeatureCollection. Set to null if no geo file exists yet — the map section will render a 'no geographic data' placeholder gracefully. Create the file first, then set this path."
+  },
+
+  "altNames": [
+    {
+      "_note_entry": "One object per attested name. Add as many entries as needed — there is no limit. For the canonical English label, use type 'primary'. Consult data/name_types.json for the full list of types and their intended meanings.",
+      "name": "",
+      "_note_name": "The name string exactly as it appears in the source. Preserve original diacritics, capitalisation, and script. Do not normalise or correct spelling — orthographic variants are separate entries with type 'orthographic'.",
+      "type": "",
+      "_note_type": "One of the keys in data/name_types.json: 'primary', 'native', 'alternative', 'orthographic', 'location', 'translation', 'exonym'. Read the 'note' fields in name_types.json carefully — 'orthographic' vs 'alternative' and 'native' vs 'translation' are the most commonly confused pairs.",
+      "langs": [],
+      "_note_langs": "Array of BCP 47 / ISO 639 language tags indicating which language(s) this name is used in. Use 2-letter codes where available (EN, DE, FR, TR, AR) and 3-letter codes for languages without a 2-letter form (kmr, ckb, zza). Not the language being described — the language in which this name is expressed.",
+      "refs": []
+      , "_note_refs": "Array of reference ids from data/references.json that attest this specific name in this specific language. An empty array is valid and means 'observed but not yet formally cited'. Adding at least one ref is strongly encouraged — names without sources are harder to verify or contest later."
+    }
+  ],
+
+  "speakers": [
+    {
+      "_note_entry": "One object per geographic region or speaker community. Aggregate sub-regions if the data is too fine-grained to be meaningful. Diaspora communities can be listed as a single entry.",
+      "region": "",
+      "_note_region": "A human-readable region label, as specific as the data allows. Prefer named regions over country names alone when distribution is sub-national (e.g. 'Duhok Governorate (Iraq)' rather than just 'Iraq'). For diaspora, 'Diaspora (post-YYYY)' is a useful convention when a displacement event is the relevant context.",
+      "count": 0
+      , "_note_count": "Estimated speaker count as a whole integer. Use the most recent credible source available and add a factoid citing it. Round to a sensible level of precision — reporting 1,234,567 implies false accuracy. A round number like 1200000 is more honest for most estimates."
+    }
+  ],
+
+  "scripts": [
+    {
+      "_note_entry": "One object per distinct writing system used for this variety. A single language may have multiple scripts (e.g. Latin and Arabic-based for Kurmanji). Order from most widely used to least.",
+      "name": "",
+      "_note_name": "A descriptive label for the script, including the tradition or standard where relevant (e.g. 'Latin (Bedirxan)', 'Arabic-based (Sorani script)'). This label appears as a clickable header on the info page.",
+      "dir": "",
+      "_note_dir": "Text direction: 'ltr' (left-to-right) or 'rtl' (right-to-left). Affects layout of the character grid on the info page.",
+      "note": null,
+      "_note_note": "Optional prose description of this script's history, standardisation status, or use context for this particular language variety. Displayed in the info panel when the script header is clicked. Use null if nothing noteworthy needs recording.",
+      "refs": [],
+      "_note_refs": "Reference ids from data/references.json attesting the use of this script for this language variety at the system level (i.e. sources that discuss the script as a whole, not individual characters). Character-level refs go on each char entry below.",
+      "chars": [
+        {
+          "_note_entry": "One object per character in the inventory. List in the conventional alphabetical or presentation order for the script. Both the rich object format (used here) and a plain string array are accepted — but always use the object format for new entries so refs and notes can be added later without restructuring.",
+          "char": "",
+          "_note_char": "The character as a single Unicode string. Include the uppercase or canonical form here. If the script distinguishes case, list only the uppercase / base form — the renderer displays it as-is.",
+          "refs": [],
+          "_note_refs": "Reference ids attesting the inclusion of this specific character in the inventory for this specific language variety. Different sources sometimes report different inventories — document each source separately as a separate altNames-style approach is not needed here; just accumulate all ref ids in this array.",
+          "note": null
+          , "_note_note": "Optional one- or two-sentence phonological or orthographic note about this character in the context of this language: what sound it represents, whether it is a language-specific addition to the base alphabet, or any dialectal variation in its use. Use null if nothing needs recording."
+        }
+      ]
+    }
+  ],
+
+  "features": {},
+  "_note_features": "Free-form key-value object of typological features. Both keys and values are plain strings. There is no fixed schema — add whatever is relevant and well-attested for this variety. Conventional keys used elsewhere in the project include: 'Morphological type', 'Word order', 'Case system', 'Gender', 'Pro-drop', 'Evidentiality', 'Split ergativity'. Consistency across entries makes the feature cards more comparable, but do not force a feature into the schema if the data does not support it.",
+
+  "vocab": [
+    {
+      "_note_entry": "One object per lexical entry. A small representative word list — 6 to 20 items — is sufficient for the info page. For full lexical documentation, link to an external resource via a factoid instead.",
+      "gloss": "",
+      "_note_gloss": "The English meaning, using Leipzig Glossing conventions where relevant (e.g. '1sg', 'nom.', 'pres.'). Keep concise.",
+      "form": "",
+      "_note_form": "The word form in the native script or romanisation standard used for this variety. Include diacritics faithfully.",
+      "ipa": ""
+      , "_note_ipa": "Broad IPA transcription without enclosing brackets — the renderer adds [ ] automatically. Use a consistent level of phonemic or phonetic detail across entries."
+    }
+  ],
+
+  "factoids": [
+    {
+      "_note_entry": "One object per factoid. Use factoids for anything that does not fit the structured fields above: historical notes, sociolinguistic context, classification debates, documentation status, notable features, or links to external resources. There is no limit on the number of factoids.",
+      "text": "",
+      "_note_text": "The factoid as a single prose sentence or short paragraph. Write in third person. Avoid hedging language that cannot be supported — if a claim is contested, say so directly in the text.",
+      "src": null
+      , "_note_src": "A free-form citation string (NOT a ref id from references.json). This field is display-only, not machine-linked. Example: 'Haig & Öpengin 2014', 'Iraqi Constitution 2005'. Use null if no specific source is being cited, but try to avoid unsourced factoids wherever possible."
+    }
+  ]
+}

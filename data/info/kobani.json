@@ -1,0 +1,403 @@
+{
+  "id": "kobani",
+  "name": "Kobani",
+  "nativeName": "Kurdiya Kobaniyê",
+  "type": "dialect",
+  "iso": null,
+  "glottocode": null,
+  "status": "endangered",
+  "family": [
+    "Indo-European",
+    "Iranian",
+    "Northwestern Iranian",
+    "Kurdish",
+    "Northern Kurdish"
+  ],
+  "macroLanguage": "kurmanji",
+  "dialects": [],
+  "siblings": [
+    "badini"
+  ],
+  "relatedProjects": [
+    "prj-atlas",
+    "prj-docu"
+  ],
+  "altNames": [
+    {
+      "name": "Kobani",
+      "type": "primary",
+      "langs": [
+        "EN"
+      ],
+      "refs": [
+        "eth23",
+        "wiki_k",
+        "unhcr15",
+        "haig14"
+      ]
+    },
+    {
+      "name": "Kurdiya Kobaniyê",
+      "type": "native",
+      "langs": [
+        "kmr"
+      ],
+      "refs": [
+        "field23",
+        "open16"
+      ]
+    },
+    {
+      "name": "Kurdî ya Kobaniyê",
+      "type": "native",
+      "langs": [
+        "kmr"
+      ],
+      "refs": [
+        "field23"
+      ]
+    },
+    {
+      "name": "Kobani Kurdish",
+      "type": "alternative",
+      "langs": [
+        "EN"
+      ],
+      "refs": [
+        "wiki_k",
+        "haig14"
+      ]
+    },
+    {
+      "name": "Kobani dialect",
+      "type": "alternative",
+      "langs": [
+        "EN"
+      ],
+      "refs": [
+        "wiki_k",
+        "open16"
+      ]
+    },
+    {
+      "name": "Kobanî",
+      "type": "orthographic",
+      "langs": [
+        "kmr"
+      ],
+      "refs": [
+        "open16",
+        "bedir32",
+        "field23"
+      ]
+    },
+    {
+      "name": "Kobanê",
+      "type": "orthographic",
+      "langs": [
+        "kmr"
+      ],
+      "refs": [
+        "field23",
+        "bedir32"
+      ]
+    },
+    {
+      "name": "Kobane",
+      "type": "orthographic",
+      "langs": [
+        "EN",
+        "DE"
+      ],
+      "refs": [
+        "unhcr15",
+        "wiki_k"
+      ]
+    },
+    {
+      "name": "'Ayn al-'Arab Kurdish",
+      "type": "location",
+      "langs": [
+        "EN"
+      ],
+      "refs": [
+        "wiki_k",
+        "field23"
+      ]
+    },
+    {
+      "name": "عين العرب",
+      "type": "location",
+      "langs": [
+        "AR"
+      ],
+      "refs": [
+        "unhcr15"
+      ]
+    },
+    {
+      "name": "Kobanê Kürtçesi",
+      "type": "translation",
+      "langs": [
+        "TR"
+      ],
+      "refs": [
+        "skut08"
+      ]
+    },
+    {
+      "name": "Kobane Kürtçesi",
+      "type": "translation",
+      "langs": [
+        "TR"
+      ],
+      "refs": []
+    }
+  ],
+  "speakers": [
+    {
+      "region": "Kobani / Ayn al-Arab (Syria)",
+      "count": 120000
+    },
+    {
+      "region": "Diaspora (post-2015)",
+      "count": 80000
+    }
+  ],
+  "scripts": [
+    {
+      "name": "Latin (Bedirxan)",
+      "dir": "ltr",
+      "note": "The standard Latin orthography for Kurmanji/Kobani, developed by Jeladet Ali Bedirxan and published in the Hawar journal from 1932. Widely used by speakers in Syria and the diaspora.",
+      "refs": [
+        "bed70",
+        "bedir32"
+      ],
+      "chars": [
+        {
+          "char": "A",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the short low vowel /a/."
+        },
+        {
+          "char": "B",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "C",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "Ç",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the affricate /tʃ/ (as in English 'church'). Absent from the standard Latin alphabet; introduced specifically for Kurmanji."
+        },
+        {
+          "char": "D",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "E",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the short mid vowel /ɛ/."
+        },
+        {
+          "char": "Ê",
+          "refs": [
+            "bed70",
+            "bedir32"
+          ],
+          "note": "Represents the long mid vowel /eː/. One of three distinctively Kurdish vowel letters introduced by Bedirxan. Kobani Kurdish preserves this contrast clearly."
+        },
+        {
+          "char": "F",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "G",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "H",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "I",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the short high unrounded vowel /ɪ/."
+        },
+        {
+          "char": "Î",
+          "refs": [
+            "bed70",
+            "bedir32"
+          ],
+          "note": "Represents the long high vowel /iː/. Distinctively Kurdish; the Î/I distinction is phonemically active in Kobani Kurdish."
+        },
+        {
+          "char": "J",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "K",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "L",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "M",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "N",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "O",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "P",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "Q",
+          "refs": [
+            "field23"
+          ],
+          "note": "Represents the uvular stop /q/. Notably retained in Kobani Kurdish where many other Kurmanji dialects have shifted this to /k/ before front vowels."
+        },
+        {
+          "char": "R",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "S",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "Ş",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the postalveolar fricative /ʃ/ (as in English 'shoe'). Adopted from the Turkish orthographic convention."
+        },
+        {
+          "char": "T",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "U",
+          "refs": [
+            "bed70"
+          ],
+          "note": "Represents the short high rounded vowel /ʊ/."
+        },
+        {
+          "char": "Û",
+          "refs": [
+            "bed70",
+            "bedir32"
+          ],
+          "note": "Represents the long high rounded vowel /uː/. The third distinctively Kurdish vowel letter introduced by Bedirxan."
+        },
+        {
+          "char": "V",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "W",
+          "refs": [
+            "field23"
+          ],
+          "note": "Represents the labio-velar approximant /w/. Re-introduced in the Bedirxan system to reflect its presence in Kurmanji phonology."
+        },
+        {
+          "char": "X",
+          "refs": [
+            "field23"
+          ],
+          "note": "Represents the voiceless velar fricative /x/ (as in Scottish 'loch'). Productive in Kobani Kurdish, notably in loanwords from Arabic."
+        },
+        {
+          "char": "Y",
+          "refs": [],
+          "note": null
+        },
+        {
+          "char": "Z",
+          "refs": [],
+          "note": null
+        }
+      ]
+    }
+  ],
+  "features": {
+    "Morphological type": "Fusional",
+    "Word order": "SOV",
+    "Vowel system": "7 vowels (Ê, Î, Û)",
+    "Uvular /q/": "Retained",
+    "Loanwords": "Arabic (heavy), Turkish (moderate)"
+  },
+  "vocab": [
+    {
+      "gloss": "water",
+      "form": "av",
+      "ipa": "av"
+    },
+    {
+      "gloss": "go (1sg pres.)",
+      "form": "diçim",
+      "ipa": "dɪˈtʃɪm"
+    },
+    {
+      "gloss": "I said",
+      "form": "min got",
+      "ipa": "mɪn ɡot"
+    }
+  ],
+  "factoids": [
+    {
+      "text": "The 2014–2015 ISIL siege displaced the majority of speakers; the primary community now exists in diaspora.",
+      "src": "UNHCR 2015"
+    },
+    {
+      "text": "Kobani retains phonological conservatisms considered archaic relative to other Kurmanji dialects.",
+      "src": "Haig & Öpengin 2014"
+    }
+  ],
+  "geo": {
+    "centroid": [
+      38.356,
+      36.893
+    ],
+    "file": "data/geo/kobani.geojson"
+  }
+}

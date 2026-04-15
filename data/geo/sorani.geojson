@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [45.5, 35.5]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Central Kurdish / Sorani (centroid)",
+        "note": "Approximate centroid between the Iraqi and Iranian Sorani-speaking areas",
+        "certainty": "approximate",
+        "source": "eth23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [[
+            [43.5, 35.0], [46.5, 35.0], [46.5, 37.0], [43.5, 37.0], [43.5, 35.0]
+          ]],
+          [[
+            [45.0, 33.5], [48.5, 33.5], [48.5, 36.5], [45.0, 36.5], [45.0, 33.5]
+          ]]
+        ]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Sorani speaker areas (Iraqi and Iranian Kurdistan)",
+        "note": "Two main regions: Iraqi Kurdistan (Erbil and Sulaymaniyah governorates, ~4.5M speakers) and Iranian Kurdistan Province with parts of Kermanshahan (~2M speakers). Sorani is the official language of the Kurdistan Region of Iraq. Boundaries are approximate.",
+        "certainty": "approximate",
+        "source": "eth23"
+      }
+    }
+  ]
+}

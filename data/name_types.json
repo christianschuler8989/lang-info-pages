@@ -1,0 +1,51 @@
+{
+  "primary": {
+    "label": "primary name",
+    "note": "The single canonical English-language label used as the page title and in the sidebar. Every language entry must have exactly one primary name. Choose the most widely accepted scholarly or ISO/Glottolog term in English. Do not use this type for names in other languages or for alternative English names — those go under 'alternative'.",
+    "col": "#1D9E75",
+    "bg": "#e1f5ee",
+    "tx": "#085041"
+  },
+  "native": {
+    "label": "native / endonym",
+    "note": "A name used by the speaker community itself, written in the language's own script(s) or romanisation. There can be multiple native names (e.g. different scripts, or different self-designations across sub-communities). Contrast with 'translation': native names are in the language itself; translations are renderings of the name in a different language.",
+    "col": "#D85A30",
+    "bg": "#faece7",
+    "tx": "#4A1B0C"
+  },
+  "alternative": {
+    "label": "alternative",
+    "note": "A genuinely different name for the same language variety, in any language, that does not fit any other category. Use this as the catch-all for names that are not translations, not orthographic variants, not location-based, not exonyms, and not the primary name. Examples: an older scholarly term, a popular/informal name, or a name from a related-language community that is neutral in tone.",
+    "col": "#7F77DD",
+    "bg": "#eeedfe",
+    "tx": "#3C3489"
+  },
+  "orthographic": {
+    "label": "orthographic var.",
+    "note": "A variant spelling of the *same name* — the underlying phonological form is identical, only the written convention differs (different diacritics, letter choices, or transliteration standards). Example: 'Kobani', 'Kobanî', and 'Kobanê' are all the same name spelled differently. If the name itself is different (not just the spelling), use 'alternative' instead.",
+    "col": "#378ADD",
+    "bg": "#e6f1fb",
+    "tx": "#042C53"
+  },
+  "location": {
+    "label": "location-based",
+    "note": "A name derived from a geographic place name, used to refer to the language variety spoken there. Common for dialects and low-resource varieties that lack a widely agreed-upon proper name. Example: 'Kobani Kurdish' or 'Duhoki' referring to the variety of Duhok. Include both the English form and any local-language forms as separate entries if both are attested.",
+    "col": "#BA7517",
+    "bg": "#faeeda",
+    "tx": "#412402"
+  },
+  "translation": {
+    "label": "translation",
+    "note": "A rendering of the language's name in a different (meta-)language — not the language itself. These are neutral, referential translations. Examples: 'Nordkurdisch' (German for 'Northern Kurdish'), 'Kurde du Nord' (French). Tag each entry with the appropriate language code in the 'langs' field. Contrast with 'native': a native name is in the language itself; a translation is in a different language used to talk *about* it.",
+    "col": "#888780",
+    "bg": "#f1efe8",
+    "tx": "#2C2C2A"
+  },
+  "exonym": {
+    "label": "exonym",
+    "note": "A name given to the language by an outside community — typically a neighboring, dominant, or historically powerful group — which the speaker community itself does not use, or actively rejects. Exonyms often carry political or social weight and should be documented without endorsement. Example: 'Zaza' is used by Kurmanji speakers to refer to Zazaki, but Zazaki speakers call their language 'Kirmancki' or 'Dimli'. Always attach references that attest the exonym's use.",
+    "col": "#D4537E",
+    "bg": "#fbeaf0",
+    "tx": "#4B1528"
+  }
+}

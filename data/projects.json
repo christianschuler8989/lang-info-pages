@@ -1,0 +1,6 @@
+{
+  "prj-iran":  { "name": "NW Iranian Varieties Atlas",        "role": "Principal Investigator" },
+  "prj-atlas": { "name": "Kurdish Dialect Geography",         "role": "Co-Investigator" },
+  "prj-mt":    { "name": "Low-Resource NMT for Kurmanji",     "role": "Lead Researcher" },
+  "prj-docu":  { "name": "Documentation of Kobani Kurdish",   "role": "Lead Researcher" }
+}

@@ -1,0 +1,50 @@
+{
+  "journal": {
+    "label": "journal",
+    "note": "A peer-reviewed journal article or conference paper published in a proceedings volume. Use this for the vast majority of academic linguistic publications. If a paper appears in an edited book rather than a journal or proceedings volume, use 'book' instead. Do not use for working papers or pre-prints unless they have been formally published.",
+    "bg": "#e6f1fb",
+    "tx": "#0C447C"
+  },
+  "book": {
+    "label": "book",
+    "note": "A monograph, edited volume, or a chapter within an edited volume. Also use this for formally published dissertations (i.e. those released by a publisher as a book). Reference grammars, dictionaries, and linguistic handbooks belong here. If the work is an unpublished thesis or dissertation, use 'dissertation' instead.",
+    "bg": "#eeedfe",
+    "tx": "#3C3489"
+  },
+  "dissertation": {
+    "label": "thesis",
+    "note": "An unpublished or informally circulated MA thesis, PhD dissertation, or Habilitation. If the dissertation was subsequently published as a book by a publisher, use 'book' instead. Always record the awarding institution and year in the reference entry, as dissertations are otherwise difficult to track down.",
+    "bg": "#faeeda",
+    "tx": "#633806"
+  },
+  "database": {
+    "label": "database",
+    "note": "A structured online linguistic database or reference resource, such as Ethnologue, Glottolog, or WALS. Use this for resources that are explicitly maintained as curated datasets rather than general websites. If the resource is more of an editorial website or a Wikipedia-style article, use 'web' instead. Always record the edition or access year since these databases are regularly updated.",
+    "bg": "#eaf3de",
+    "tx": "#3B6D11"
+  },
+  "report": {
+    "label": "report",
+    "note": "An institutional or organisational report, such as those produced by the UN, UNESCO, UNHCR, NGOs, or government bodies. Also use for sociolinguistic surveys and language vitality assessments not published as journal articles. Contrast with 'fieldnotes': reports are formally authored documents with institutional backing; fieldnotes are personal and unpublished.",
+    "bg": "#fbeaf0",
+    "tx": "#72243E"
+  },
+  "standard": {
+    "label": "standard",
+    "note": "A formal normative document: ISO standards (e.g. ISO 639 language codes), official orthography decisions, constitutional language provisions, or language policy decrees. These are typically produced by standards bodies, governments, or intergovernmental organisations. Use 'report' for descriptive institutional documents; reserve 'standard' for documents that are explicitly prescriptive or legally binding.",
+    "bg": "#f1efe8",
+    "tx": "#444441"
+  },
+  "fieldnotes": {
+    "label": "field notes",
+    "note": "Personal, unpublished documentation collected during fieldwork — notes, recordings, elicited word lists, or transcriptions that have not appeared in any formal publication. Since field notes are typically not publicly accessible, always specify the collector, date, and location in the reference entry so the source can be traced. Contrast with 'report', which is institutional and formally authored.",
+    "bg": "#faece7",
+    "tx": "#4A1B0C"
+  },
+  "web": {
+    "label": "web",
+    "note": "A general online source that does not fit any other category — a website, blog post, Wikipedia article, or online news item. Use sparingly: prefer peer-reviewed or formally published sources wherever possible. Because web content can disappear or change, always record the URL and the date accessed. For structured linguistic databases (Ethnologue, Glottolog, etc.), use 'database' instead.",
+    "bg": "#f1efe8",
+    "tx": "#444441"
+  }
+}

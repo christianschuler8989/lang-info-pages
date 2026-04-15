@@ -1,0 +1,185 @@
+{
+  "badini": {
+    "id": "badini",
+    "name": "Badini",
+    "nativeName": "Badînanî",
+    "type": "dialect",
+    "iso": null,
+    "glottocode": null,
+    "status": "vulnerable",
+    "family": [
+      "Indo-European",
+      "Iranian",
+      "Northwestern Iranian",
+      "Kurdish",
+      "Northern Kurdish"
+    ],
+    "macroLanguage": "kurmanji",
+    "dialects": [],
+    "siblings": [
+      "kobani"
+    ],
+    "relatedProjects": [],
+    "altNames": [
+      {
+        "name": "Badini",
+        "type": "primary",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "mck61",
+          "eth23"
+        ]
+      },
+      {
+        "name": "Badînanî",
+        "type": "native",
+        "langs": [
+          "kmr"
+        ],
+        "refs": [
+          "mck61",
+          "field23"
+        ]
+      },
+      {
+        "name": "Badinani",
+        "type": "orthographic",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "haig14",
+          "open16"
+        ]
+      },
+      {
+        "name": "Badini Kurmanji",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "mck61",
+          "haig14"
+        ]
+      },
+      {
+        "name": "Duhoki",
+        "type": "location",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "field23"
+        ]
+      },
+      {
+        "name": "Duhokî",
+        "type": "location",
+        "langs": [
+          "kmr"
+        ],
+        "refs": [
+          "field23"
+        ]
+      }
+    ],
+    "speakers": [
+      {
+        "region": "Duhok Governorate (Iraq)",
+        "count": 900000
+      },
+      {
+        "region": "Northwest Syria",
+        "count": 200000
+      }
+    ],
+    "scripts": [
+      {
+        "name": "Arabic-based (primary in Iraq)",
+        "dir": "rtl",
+        "chars": [
+          "ا",
+          "ب",
+          "پ",
+          "ت",
+          "ج",
+          "چ",
+          "ح",
+          "خ",
+          "د",
+          "ر",
+          "ز",
+          "ژ",
+          "س",
+          "ش",
+          "ف",
+          "ڤ",
+          "ق",
+          "ک",
+          "گ",
+          "ل",
+          "م",
+          "ن",
+          "ه",
+          "و",
+          "ی"
+        ]
+      },
+      {
+        "name": "Latin (Bedirxan)",
+        "dir": "ltr",
+        "chars": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "Ê",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "Û",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      }
+    ],
+    "features": {
+      "Morphological type": "Fusional",
+      "Word order": "SOV",
+      "Script (Iraq)": "Arabic-based"
+    },
+    "vocab": [],
+    "factoids": [
+      {
+        "text": "Badini is the primary Kurmanji dialect of the Duhok Governorate and the broader Badinan region of Iraqi Kurdistan.",
+        "src": "MacKenzie 1961"
+      }
+    ],
+    "geo": {
+      "centroid": [
+        42.97,
+        36.87
+      ],
+      "file": "data/geo/badini.geojson"
+    }
+  }
+}

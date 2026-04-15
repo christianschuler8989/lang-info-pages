@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [38.356, 36.893]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Kobani / Ayn al-Arab",
+        "note": "Urban centre of the Kobani dialect area; primary attested reference coordinate",
+        "certainty": "attested",
+        "source": "field23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [37.8, 36.5], [38.9, 36.5], [38.9, 37.15], [37.8, 37.15], [37.8, 36.5]
+        ]]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Kobani canton (pre-2015 reference area)",
+        "note": "Approximate extent of the traditional Kobani dialect area in northern Syria, corresponding roughly to the pre-2015 Kobani canton. The majority of speakers were displaced during the 2014–2015 siege and now reside in diaspora communities, primarily in Germany and other European countries.",
+        "certainty": "approximate",
+        "source": "unhcr15"
+      }
+    }
+  ]
+}

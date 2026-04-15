@@ -1,0 +1,219 @@
+{
+  "sorani": {
+    "id": "sorani",
+    "name": "Central Kurdish",
+    "nativeName": "سۆرانی",
+    "type": "language",
+    "iso": "ckb",
+    "glottocode": "cent1972",
+    "status": "vulnerable",
+    "family": [
+      "Indo-European",
+      "Iranian",
+      "Northwestern Iranian",
+      "Kurdish"
+    ],
+    "macroLanguage": "kurdish",
+    "dialects": [
+      "mukri",
+      "sulaimani"
+    ],
+    "siblings": [
+      "kurmanji",
+      "zazaki"
+    ],
+    "relatedProjects": [
+      "prj-atlas"
+    ],
+    "altNames": [
+      {
+        "name": "Central Kurdish",
+        "type": "primary",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "eth23",
+          "iso639",
+          "glotto",
+          "haig14"
+        ]
+      },
+      {
+        "name": "سۆرانی",
+        "type": "native",
+        "langs": [
+          "ckb"
+        ],
+        "refs": [
+          "thack06",
+          "iraqcon",
+          "field23"
+        ]
+      },
+      {
+        "name": "Sorani",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "thack06",
+          "haig14",
+          "mck61",
+          "has92"
+        ]
+      },
+      {
+        "name": "Sorani Kurdish",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "thack06",
+          "eth23",
+          "kreyen"
+        ]
+      },
+      {
+        "name": "Zentralkurdisch",
+        "type": "translation",
+        "langs": [
+          "DE"
+        ],
+        "refs": [
+          "haig14"
+        ]
+      },
+      {
+        "name": "Kurde central",
+        "type": "translation",
+        "langs": [
+          "FR"
+        ],
+        "refs": [
+          "blau"
+        ]
+      },
+      {
+        "name": "Orta Kürtçe",
+        "type": "translation",
+        "langs": [
+          "TR"
+        ],
+        "refs": []
+      },
+      {
+        "name": "Mukri",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "mck61"
+        ]
+      }
+    ],
+    "speakers": [
+      {
+        "region": "Iraq (Kurdistan Region)",
+        "count": 4500000
+      },
+      {
+        "region": "Iran (Sanandaj area)",
+        "count": 2000000
+      },
+      {
+        "region": "Diaspora",
+        "count": 600000
+      }
+    ],
+    "scripts": [
+      {
+        "name": "Arabic-based (Sorani script)",
+        "dir": "rtl",
+        "chars": [
+          "ا",
+          "ب",
+          "پ",
+          "ت",
+          "ج",
+          "چ",
+          "ح",
+          "خ",
+          "د",
+          "ر",
+          "ز",
+          "ژ",
+          "س",
+          "ش",
+          "ع",
+          "غ",
+          "ف",
+          "ڤ",
+          "ق",
+          "ک",
+          "گ",
+          "ل",
+          "م",
+          "ن",
+          "ه",
+          "و",
+          "ی",
+          "ئ",
+          "ڵ",
+          "ڕ",
+          "ە"
+        ]
+      }
+    ],
+    "features": {
+      "Morphological type": "Agglutinative",
+      "Word order": "SOV",
+      "Case system": "None (post-positional)",
+      "Gender": "None (lost)",
+      "Definiteness": "Suffix -eke",
+      "Pro-drop": "Yes"
+    },
+    "vocab": [
+      {
+        "gloss": "water",
+        "form": "ئاو",
+        "ipa": "ɑːw"
+      },
+      {
+        "gloss": "fire",
+        "form": "ئاگر",
+        "ipa": "ˈɑːɡɾ"
+      },
+      {
+        "gloss": "I",
+        "form": "من",
+        "ipa": "mɪn"
+      },
+      {
+        "gloss": "good",
+        "form": "باش",
+        "ipa": "bɑːʃ"
+      }
+    ],
+    "factoids": [
+      {
+        "text": "Sorani has official status in the Kurdistan Region of Iraq alongside Arabic.",
+        "src": "Iraqi Constitution 2005"
+      },
+      {
+        "text": "Unlike Kurmanji, Sorani has lost grammatical gender almost entirely.",
+        "src": "Thackston 2006"
+      }
+    ],
+    "geo": {
+      "centroid": [
+        45.5,
+        35.5
+      ],
+      "file": "data/geo/sorani.geojson"
+    }
+  }
+}

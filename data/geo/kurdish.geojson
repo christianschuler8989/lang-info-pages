@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [44.0, 37.5]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Kurdish-speaking region (centroid)",
+        "note": "Approximate geographic centre of the Kurdish dialect continuum",
+        "certainty": "approximate",
+        "source": "izady92"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [35.5, 36.8],
+          [37.0, 36.0],
+          [44.0, 35.5],
+          [46.5, 34.0],
+          [49.0, 34.5],
+          [49.0, 37.5],
+          [45.5, 38.5],
+          [44.0, 41.0],
+          [39.5, 41.0],
+          [36.5, 38.5],
+          [35.0, 37.5],
+          [35.5, 36.8]
+        ]]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Kurdish-speaking region (approximate outer boundary)",
+        "note": "Highly approximate outer boundary of the Kurdish dialect continuum across Turkey, Syria, Iraq, and Iran. Encompasses many non-Kurdish-majority areas and sub-regions with different varieties. Use sub-variety pages for more precise distributions.",
+        "certainty": "approximate",
+        "source": "izady92"
+      }
+    }
+  ]
+}

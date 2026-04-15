@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [39.5, 39.1]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Zazaki / Kirmancki (centroid)",
+        "note": "Approximate centroid of the Zazaki-speaking area, near Tunceli (Dersim), the historical and cultural centre",
+        "certainty": "approximate",
+        "source": "selc98"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [37.5, 38.2], [41.8, 38.2], [41.8, 40.0], [37.5, 40.0], [37.5, 38.2]
+        ]]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Zazaki speaker area (eastern Anatolia)",
+        "note": "Approximate area of Zazaki/Kirmancki speakers in eastern Turkey, primarily Tunceli (Dersim), Bingöl, Elazığ, and parts of Erzincan and Sivas. Zazaki speakers are highly dispersed and intermingled with Turkish and Kurmanji-speaking communities throughout. Many speakers have migrated to western Turkey and European diaspora.",
+        "certainty": "approximate",
+        "source": "todd85"
+      }
+    }
+  ]
+}

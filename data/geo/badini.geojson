@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [42.97, 36.87]
+      },
+      "properties": {
+        "type": "centroid",
+        "label": "Duhok / Badini (centroid)",
+        "note": "Located at Duhok city, the main urban centre of the Badini-speaking area in Iraqi Kurdistan",
+        "certainty": "attested",
+        "source": "field23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [[
+            [42.0, 36.3], [44.5, 36.3], [44.5, 37.6], [42.0, 37.6], [42.0, 36.3]
+          ]],
+          [[
+            [36.2, 36.4], [37.5, 36.4], [37.5, 37.0], [36.2, 37.0], [36.2, 36.4]
+          ]]
+        ]
+      },
+      "properties": {
+        "type": "speaker_area",
+        "label": "Badini speaker areas",
+        "note": "Two main areas: Duhok Governorate in Iraqi Kurdistan (primary, ~900K speakers) and the Afrin district in northwestern Syria (secondary, ~200K). The Duhok area constitutes the heartland of the Badinan region, from which the dialect takes its name.",
+        "certainty": "approximate",
+        "source": "mck61"
+      }
+    }
+  ]
+}

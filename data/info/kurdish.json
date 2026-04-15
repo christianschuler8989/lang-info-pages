@@ -1,0 +1,235 @@
+{
+  "kurdish": {
+    "id": "kurdish",
+    "name": "Kurdish",
+    "nativeName": "کوردی / Kurdî",
+    "type": "macro",
+    "iso": "kur",
+    "glottocode": "kurd1259",
+    "status": "vulnerable",
+    "family": [
+      "Indo-European",
+      "Iranian",
+      "Northwestern Iranian"
+    ],
+    "macroLanguage": null,
+    "dialects": [
+      "kurmanji",
+      "sorani",
+      "zazaki"
+    ],
+    "siblings": [],
+    "relatedProjects": [
+      "prj-iran",
+      "prj-atlas"
+    ],
+    "altNames": [
+      {
+        "name": "Kurdish",
+        "type": "primary",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "eth23",
+          "iso639",
+          "glotto",
+          "haig14"
+        ]
+      },
+      {
+        "name": "Kurdî",
+        "type": "native",
+        "langs": [
+          "kmr"
+        ],
+        "refs": [
+          "bed70",
+          "bedir32",
+          "chyet",
+          "field23"
+        ]
+      },
+      {
+        "name": "کوردی",
+        "type": "native",
+        "langs": [
+          "ckb",
+          "fa"
+        ],
+        "refs": [
+          "thack06",
+          "has92"
+        ]
+      },
+      {
+        "name": "Kurdisch",
+        "type": "translation",
+        "langs": [
+          "DE"
+        ],
+        "refs": [
+          "selc98",
+          "haig14"
+        ]
+      },
+      {
+        "name": "Kurde",
+        "type": "translation",
+        "langs": [
+          "FR"
+        ],
+        "refs": [
+          "lescot",
+          "blau"
+        ]
+      },
+      {
+        "name": "Kürtçe",
+        "type": "translation",
+        "langs": [
+          "TR"
+        ],
+        "refs": [
+          "skut08"
+        ]
+      },
+      {
+        "name": "Kurdish language",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "kreyen",
+          "has92"
+        ]
+      },
+      {
+        "name": "Kurd",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "izady92"
+        ]
+      }
+    ],
+    "speakers": [
+      {
+        "region": "Turkey",
+        "count": 15000000
+      },
+      {
+        "region": "Iran",
+        "count": 6500000
+      },
+      {
+        "region": "Iraq",
+        "count": 5500000
+      },
+      {
+        "region": "Syria",
+        "count": 2000000
+      }
+    ],
+    "scripts": [
+      {
+        "name": "Latin (Bedirxan alphabet)",
+        "dir": "ltr",
+        "chars": [
+          "A",
+          "B",
+          "C",
+          "Ç",
+          "D",
+          "E",
+          "Ê",
+          "F",
+          "G",
+          "H",
+          "I",
+          "Î",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "Ş",
+          "T",
+          "U",
+          "Û",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      {
+        "name": "Arabic-based (Sorani script)",
+        "dir": "rtl",
+        "chars": [
+          "ا",
+          "ب",
+          "پ",
+          "ت",
+          "ج",
+          "چ",
+          "ح",
+          "خ",
+          "د",
+          "ر",
+          "ز",
+          "ژ",
+          "س",
+          "ش",
+          "ع",
+          "غ",
+          "ف",
+          "ڤ",
+          "ق",
+          "ک",
+          "گ",
+          "ل",
+          "م",
+          "ن",
+          "ه",
+          "و",
+          "ی",
+          "ئ"
+        ]
+      }
+    ],
+    "features": {
+      "Morphological type": "Fusional / Agglutinative",
+      "Word order": "SOV (basic)",
+      "Case system": "Ergative-absolutive (partial)",
+      "Gender": "Grammatical (m/f)"
+    },
+    "vocab": [],
+    "factoids": [
+      {
+        "text": "Kurdish is a dialect continuum; mutual intelligibility between Kurmanji and Sorani is limited.",
+        "src": "Haig & Öpengin 2014"
+      },
+      {
+        "text": "No single Kurdish writing standard exists; different varieties use different scripts, often for political reasons.",
+        "src": "Hassanpour 1992"
+      }
+    ],
+    "geo": {
+      "centroid": [
+        44.0,
+        37.5
+      ],
+      "file": "data/geo/kurdish.geojson"
+    }
+  }
+}

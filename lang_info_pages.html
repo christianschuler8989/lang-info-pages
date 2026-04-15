@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Language Info System</title>
+
+<!-- Leaflet — must be evaluated before js/language_map.js runs -->
+<link  rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+<!-- Site stylesheet -->
+<link rel="stylesheet" href="css/styles.css">
+
+<style>
+  /* ─────────────────────────────────────────────────────────────────────────
+     Panel — always visible at fixed width.
+     The previous width:0 / transition / .open mechanism is removed.
+     Copy this block into styles.css and delete the old .ipanel / .ipanel.open
+     rules there.
+     ───────────────────────────────────────────────────────────────────────── */
+  .ipanel {
+    width: 290px !important;   /* override any width:0 left in styles.css     */
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: none !important;
+  }
+
+  /* ─────────────────────────────────────────────────────────────────────────
+     Responsive two-column grid (names | map).
+     Stack vertically on viewports narrower than 700 px.
+     The .top-grid class is emitted by main.js.
+     Add this media query to styles.css when tidying up.
+     ───────────────────────────────────────────────────────────────────────── */
+  @media (max-width: 700px) {
+    .top-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+
+  /* ─────────────────────────────────────────────────────────────────────────
+     Leaflet tooltip — .lang-tooltip is set on every bindTooltip() call in
+     language_map.js. Move into styles.css when tidying up.
+     ───────────────────────────────────────────────────────────────────────── */
+  .lang-tooltip {
+    background:    #fff;
+    border:        1px solid rgba(0, 0, 0, .12);
+    border-radius: 8px;
+    box-shadow:    0 2px 8px rgba(0, 0, 0, .12);
+    padding:       8px 11px;
+    font-family:   -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height:   1.5;
+    pointer-events: none;
+    max-width:     260px;
+  }
+  .lang-tooltip::before { display: none; }  /* suppress default Leaflet arrow */
+</style>
+</head>
+<body>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="sb-logo">Language Info</div>
+    <div class="sb-section">Legend</div>
+    <div class="sb-legend">
+      <div class="sb-leg"><span class="dot" style="background:#1D9E75"></span>macro-language</div>
+      <div class="sb-leg"><span class="dot" style="background:#7F77DD"></span>language</div>
+      <div class="sb-leg"><span class="dot" style="background:#D4537E"></span>dialect</div>
+    </div>
+    <div class="sb-section">Varieties</div>
+    <div id="sb"><div class="loading">Loading…</div></div>
+  </div>
+
+  <div class="inner">
+    <div class="main" id="main"><div class="loading">Loading data…</div></div>
+
+    <!-- Panel is always visible — no .open class toggling any more -->
+    <div class="ipanel" id="ipanel">
+      <div class="ipanel-inner">
+        <div class="ihead" id="ihead"></div>
+        <div class="ibody" id="ibody"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ES module entry point — Leaflet script tag above must already be evaluated -->
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

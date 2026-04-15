@@ -1,0 +1,230 @@
+{
+  "zazaki": {
+    "id": "zazaki",
+    "name": "Zazaki",
+    "nativeName": "Zazaca / Kirmancki",
+    "type": "language",
+    "iso": "zza",
+    "glottocode": "zaza1246",
+    "status": "definitely endangered",
+    "family": [
+      "Indo-European",
+      "Iranian",
+      "Northwestern Iranian"
+    ],
+    "macroLanguage": "kurdish",
+    "dialects": [],
+    "siblings": [
+      "kurmanji",
+      "sorani"
+    ],
+    "relatedProjects": [
+      "prj-iran"
+    ],
+    "altNames": [
+      {
+        "name": "Zazaki",
+        "type": "primary",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "eth23",
+          "glotto",
+          "paul98",
+          "selc98",
+          "todd85"
+        ]
+      },
+      {
+        "name": "Zazaca",
+        "type": "translation",
+        "langs": [
+          "TR"
+        ],
+        "refs": [
+          "skut08",
+          "selc98"
+        ]
+      },
+      {
+        "name": "Kirmancki",
+        "type": "native",
+        "langs": [
+          "zza"
+        ],
+        "refs": [
+          "todd85",
+          "selc98",
+          "field23"
+        ]
+      },
+      {
+        "name": "Kirmanci",
+        "type": "native",
+        "langs": [
+          "zza"
+        ],
+        "refs": [
+          "paul98",
+          "todd85"
+        ]
+      },
+      {
+        "name": "Dimli",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "todd85",
+          "blau",
+          "paul98"
+        ]
+      },
+      {
+        "name": "Dımıli",
+        "type": "native",
+        "langs": [
+          "TR",
+          "zza"
+        ],
+        "refs": [
+          "selc98",
+          "skut08"
+        ]
+      },
+      {
+        "name": "Zaza",
+        "type": "exonym",
+        "langs": [
+          "EN",
+          "TR"
+        ],
+        "refs": [
+          "paul98",
+          "izady92",
+          "kreyen"
+        ]
+      },
+      {
+        "name": "Zaza-Gorani",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "paul98",
+          "blau"
+        ]
+      },
+      {
+        "name": "Zazaisch",
+        "type": "translation",
+        "langs": [
+          "DE"
+        ],
+        "refs": [
+          "selc98"
+        ]
+      }
+    ],
+    "speakers": [
+      {
+        "region": "Eastern Turkey (Tunceli, Bingöl, Elazığ)",
+        "count": 1500000
+      },
+      {
+        "region": "Diaspora",
+        "count": 500000
+      }
+    ],
+    "scripts": [
+      {
+        "name": "Latin (ILO standard)",
+        "dir": "ltr",
+        "chars": [
+          "A",
+          "B",
+          "C",
+          "Ç",
+          "D",
+          "E",
+          "Ê",
+          "F",
+          "G",
+          "H",
+          "I",
+          "Î",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "Ş",
+          "T",
+          "U",
+          "Û",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "Ğ"
+        ]
+      }
+    ],
+    "features": {
+      "Morphological type": "Fusional",
+      "Word order": "SOV",
+      "Case system": "Nominative-oblique-dative",
+      "Gender": "Grammatical (m/f)",
+      "Classification": "Disputed",
+      "Evidentiality": "Indirect evidential (past)"
+    },
+    "vocab": [
+      {
+        "gloss": "water",
+        "form": "aw",
+        "ipa": "aw"
+      },
+      {
+        "gloss": "fire",
+        "form": "adur",
+        "ipa": "aˈduɾ"
+      },
+      {
+        "gloss": "I",
+        "form": "ez",
+        "ipa": "ɛz"
+      },
+      {
+        "gloss": "good",
+        "form": "rındek",
+        "ipa": "ˈɾɪndɛk"
+      }
+    ],
+    "factoids": [
+      {
+        "text": "Classification is disputed: some treat Zazaki as Kurdish, others as an independent NW Iranian language related to Gorani.",
+        "src": "Paul 1998; Haig & Öpengin 2014"
+      },
+      {
+        "text": "Zazaki is the only variety here with a grammaticalised evidential marker distinguishing witnessed from reported past events.",
+        "src": "Selcan 1998"
+      }
+    ],
+    "geo": {
+      "centroid": [
+        39.5,
+        39.1
+      ],
+      "file": "data/geo/zazaki.geojson"
+    }
+  }
+}

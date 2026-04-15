@@ -1,0 +1,342 @@
+{
+  "kurmanji": {
+    "id": "kurmanji",
+    "name": "Northern Kurdish",
+    "nativeName": "Kurmancî",
+    "type": "language",
+    "iso": "kmr",
+    "glottocode": "nort2641",
+    "status": "vulnerable",
+    "family": [
+      "Indo-European",
+      "Iranian",
+      "Northwestern Iranian",
+      "Kurdish"
+    ],
+    "macroLanguage": "kurdish",
+    "dialects": [
+      "kobani",
+      "badini"
+    ],
+    "siblings": [
+      "sorani",
+      "zazaki"
+    ],
+    "relatedProjects": [
+      "prj-iran",
+      "prj-atlas",
+      "prj-mt"
+    ],
+    "altNames": [
+      {
+        "name": "Northern Kurdish",
+        "type": "primary",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "eth23",
+          "iso639",
+          "glotto",
+          "haig14"
+        ]
+      },
+      {
+        "name": "Kurmancî",
+        "type": "native",
+        "langs": [
+          "kmr"
+        ],
+        "refs": [
+          "bed70",
+          "bedir32",
+          "open16",
+          "chyet",
+          "field23"
+        ]
+      },
+      {
+        "name": "کرمانجی",
+        "type": "native",
+        "langs": [
+          "fa",
+          "ar"
+        ],
+        "refs": [
+          "has92",
+          "kreyen"
+        ]
+      },
+      {
+        "name": "Kurmanji",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "haig14",
+          "mck61",
+          "izady92",
+          "kreyen",
+          "chyet",
+          "skut08"
+        ]
+      },
+      {
+        "name": "Kurmanji Kurdish",
+        "type": "alternative",
+        "langs": [
+          "EN"
+        ],
+        "refs": [
+          "thack06",
+          "open16",
+          "eth23"
+        ]
+      },
+      {
+        "name": "Kurmanci",
+        "type": "orthographic",
+        "langs": [
+          "EN",
+          "TR"
+        ],
+        "refs": [
+          "eth23",
+          "skut08"
+        ]
+      },
+      {
+        "name": "Kurmandji",
+        "type": "orthographic",
+        "langs": [
+          "FR"
+        ],
+        "refs": [
+          "bed70",
+          "lescot"
+        ]
+      },
+      {
+        "name": "Kurmandschi",
+        "type": "orthographic",
+        "langs": [
+          "DE"
+        ],
+        "refs": [
+          "selc98"
+        ]
+      },
+      {
+        "name": "Nordkurdisch",
+        "type": "translation",
+        "langs": [
+          "DE"
+        ],
+        "refs": [
+          "selc98",
+          "haig14"
+        ]
+      },
+      {
+        "name": "Kurde du Nord",
+        "type": "translation",
+        "langs": [
+          "FR"
+        ],
+        "refs": [
+          "lescot",
+          "blau"
+        ]
+      },
+      {
+        "name": "Kuzey Kürtçesi",
+        "type": "translation",
+        "langs": [
+          "TR"
+        ],
+        "refs": [
+          "skut08"
+        ]
+      },
+      {
+        "name": "Bakurê Kurdistanê",
+        "type": "location",
+        "langs": [
+          "kmr"
+        ],
+        "refs": [
+          "field23",
+          "bedir32"
+        ]
+      },
+      {
+        "name": "Kirmanc",
+        "type": "exonym",
+        "langs": [
+          "TR"
+        ],
+        "refs": [
+          "izady92",
+          "skut08"
+        ]
+      },
+      {
+        "name": "Kirmancî",
+        "type": "exonym",
+        "langs": [
+          "zza"
+        ],
+        "refs": [
+          "todd85",
+          "selc98"
+        ]
+      }
+    ],
+    "speakers": [
+      {
+        "region": "Turkey",
+        "count": 13000000
+      },
+      {
+        "region": "Syria",
+        "count": 1800000
+      },
+      {
+        "region": "Iraq (Duhok)",
+        "count": 800000
+      },
+      {
+        "region": "Diaspora",
+        "count": 2000000
+      }
+    ],
+    "scripts": [
+      {
+        "name": "Latin (Turkey & diaspora)",
+        "dir": "ltr",
+        "chars": [
+          "A",
+          "B",
+          "C",
+          "Ç",
+          "D",
+          "E",
+          "Ê",
+          "F",
+          "G",
+          "H",
+          "I",
+          "Î",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "Ş",
+          "T",
+          "U",
+          "Û",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      {
+        "name": "Arabic-based (Iraq & Syria)",
+        "dir": "rtl",
+        "chars": [
+          "ا",
+          "ب",
+          "پ",
+          "ت",
+          "ج",
+          "چ",
+          "ح",
+          "خ",
+          "د",
+          "ر",
+          "ز",
+          "ژ",
+          "س",
+          "ش",
+          "ف",
+          "ڤ",
+          "ق",
+          "ک",
+          "گ",
+          "ل",
+          "م",
+          "ن",
+          "ه",
+          "و",
+          "ی"
+        ]
+      }
+    ],
+    "features": {
+      "Morphological type": "Fusional",
+      "Word order": "SOV",
+      "Case system": "Nominative-oblique",
+      "Gender": "Grammatical (m/f)",
+      "Split ergativity": "Yes (past transitive)",
+      "Evidentiality": "None"
+    },
+    "vocab": [
+      {
+        "gloss": "water",
+        "form": "av",
+        "ipa": "av"
+      },
+      {
+        "gloss": "fire",
+        "form": "agir",
+        "ipa": "aˈɡɪɾ"
+      },
+      {
+        "gloss": "I (nom.)",
+        "form": "ez",
+        "ipa": "ɛz"
+      },
+      {
+        "gloss": "I (obl.)",
+        "form": "min",
+        "ipa": "mɪn"
+      },
+      {
+        "gloss": "one",
+        "form": "yek",
+        "ipa": "jɛk"
+      },
+      {
+        "gloss": "good",
+        "form": "baş",
+        "ipa": "bɑːʃ"
+      }
+    ],
+    "factoids": [
+      {
+        "text": "Kurmanji is spoken by roughly 60–70% of all Kurdish speakers worldwide.",
+        "src": "Ethnologue 2023"
+      },
+      {
+        "text": "Split ergativity: in past transitive clauses, the agent is marked like an oblique, not a nominative.",
+        "src": "Haig 2008"
+      }
+    ],
+    "geo": {
+      "centroid": [
+        40.5,
+        38.5
+      ],
+      "file": "data/geo/kurmanji.geojson"
+    }
+  }
+}
